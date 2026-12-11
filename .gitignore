@@ -107,3 +107,7 @@ MobileBackups.trash
 tmbootpicker.efi
 .idea/
 .env
+
+ansible/inventory/hosts.ini
+
+ansible/vars/main.yml

@@ -1,0 +1,9 @@
+---
+- name: Actualizar todos los paquetes
+  ansible.builtin.dnf:
+    name: "*"
+    state: latest
+
+- name: Eliminar dependencias obsoletas
+  ansible.builtin.dnf:
+    autoremove: true

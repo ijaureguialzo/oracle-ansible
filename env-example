@@ -1,0 +1,2 @@
+# Clave privada para usar dentro del workspace
+SSH_PRIVATE_KEY=/home/user/.ssh/id_rsa

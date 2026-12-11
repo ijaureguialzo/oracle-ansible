@@ -1,0 +1,2 @@
+[webservers]
+172.20.227.210      ansible_user=root

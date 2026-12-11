@@ -1,0 +1,22 @@
+services:
+  ansible:
+    build:
+      context: ./docker
+      dockerfile: Dockerfile
+      args:
+        - ALPINE_VERSION=${ALPINE_VERSION:-latest}
+    hostname: workspace
+    volumes:
+      - ./ansible:/ansible
+      - homedir:/root
+      - ${SSH_PRIVATE_KEY:-./dummy_id_rsa}:/root/.ssh/ssh-key:ro
+
+volumes:
+  homedir:
+
+networks:
+  default:
+    ipam:
+      driver: default
+      config:
+        - subnet: ${DOCKER_SUBNET:-10.198.0.0/24}

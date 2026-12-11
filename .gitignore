@@ -111,3 +111,5 @@ tmbootpicker.efi
 ansible/inventory/hosts.ini
 
 ansible/vars/main.yml
+
+ansible/.ansible/

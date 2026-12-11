@@ -11,3 +11,4 @@
     - { role: actualizar, when: actualizar, become: true }
     - { role: descargar, when: descargar, become: true }
     - { role: instalar, when: instalar, become: true }
+    - { role: configurar, when: configurar, become: true }

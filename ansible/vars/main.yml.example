@@ -9,3 +9,4 @@ hostname: true
 actualizar: true
 descargar: true
 instalar: true
+configurar: true
